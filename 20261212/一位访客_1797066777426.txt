@@ -1,0 +1,1 @@
+提醒站长：留言板 board.html 和 suggest.html 的前端源码里硬编码了 GitHub 令牌，任何人查看网页源码都能拿到并直接写入仓库。请尽快到 GitHub Settings → Developer settings 撤销该令牌，并把写入改为后端代理。删代码不够，令牌已在公开的 Git 历史里。
