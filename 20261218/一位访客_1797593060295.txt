@@ -1,0 +1,1 @@
+又是我。令牌还留在 board.html / suggest.html 源码里，而且现在读取也带上了它，每次访问都会用。另外三个新问题：1) explorer.html 把文件名直接拼进 innerHTML 和 onclick 参数里，文件名带单引号或尖括号就能跳出字符串执行脚本；2) notices.html 用 marked.parse 后直接 innerHTML，markdown 里写 HTML 会执行，且 CDN 没加 SRI；3) 游戏连的是公共 MQTT，任何人发一条 isYCY:true 的 join 就能让全房 AI 消失。改法很简单：撤销令牌，渲染统一改成 textContent。
